@@ -1,4 +1,4 @@
-Hi, I'm Mr-Glitch
+Hi, I'm Mr-Glitch (Rohit Ekka)
 
 Software Developer | Python Specialist | Cybersecurity Enthusiast
 
@@ -6,7 +6,7 @@ I'm a self-taught software developer passionate about programming, technology, c
 
 I believe in continuous learning, practical development, and building strong technical knowledge.
 
-Technical Expertise
+((Technical Expertise))
 
 Programming Languages
 
@@ -20,7 +20,7 @@ Programming Languages
 - Node.js
 - Solidity
 
-Areas of Interest
+((Areas of Interest))
 
 - Software Engineering
 - Cybersecurity
@@ -29,11 +29,13 @@ Areas of Interest
 - Backend Development
 - Code Analysis and Security Research
 
-Development Tools
+((Development Tools))
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Development Tool Logos"/>
-</p>Education
+</p>
+
+((Education & About Me))
 
 **Name:-** *Rohit Ekka*
 
@@ -64,8 +66,7 @@ treat everyone kindly
        And
 light up the night
 
-
-Connect With Me
+((Connect With Me))
 
 - GitHub: "@mrglitchbz2" (https://github.com/mrglitchbz2)
 - Email: rekka936@gmail.com
